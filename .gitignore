@@ -1,0 +1,14 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+
+# Assinatura: NUNCA versionar
+keystore/
+keystore.properties
+*.jks
+*.keystore
+
+# APKs gerados (são publicados nas Releases)
+*.apk
